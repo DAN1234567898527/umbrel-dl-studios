@@ -7,7 +7,7 @@ services:
       APP_PORT: 5000
 
   web:
-    image: dlstudiosss/system-temperature:0.1.0-alpha
+    image: dlstudiosss/system-temperature:0.1.1-alpha
     restart: on-failure
     privileged: true
     pid: "host"
