@@ -1,0 +1,18 @@
+manifestVersion: 1
+id: dl-studios-system-temperature
+category: utilities
+name: TermoControl
+version: "0.1.0-alpha"
+tagline: The first smart thermal monitor and overheating protection for umbrelOS
+description: >-
+  We are the first to bring this idea to umbrelOS! TermoControl monitors all your server temperature sensors in real time and automatically protects your hardware from overheating by stopping apps, rebooting, or shutting down the system after a custom hold timer. This is currently an early alpha release (0.1.0-alpha) — regular updates are on the way, and we will make it truly ideal. We believe you shouldn't have to pay for essential protection like this — enjoy it completely for free!
+developer: DL-STUDIOS
+website: https://github.com
+dependencies: []
+repo: https://github.com
+support: https://github.com/issues
+port: 5000
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
