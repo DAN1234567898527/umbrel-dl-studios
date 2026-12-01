@@ -1,0 +1,17 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: dl-studios-system-temperature_web_1
+      APP_PORT: 5000
+
+  web:
+    image: dlstudiosss/system-temperature:0.1.0-alpha
+    restart: on-failure
+    privileged: true
+    pid: "host"
+    volumes:
+      - /sys:/sys:ro
+      - /var/run/docker.sock:/var/run/docker.sock
+      - ${APP_DATA_DIR}:/data
